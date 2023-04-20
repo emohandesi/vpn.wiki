@@ -4,7 +4,7 @@
 https://github.com/Matsuridayo/nekoray/releases
 
 ![image](https://user-images.githubusercontent.com/76447346/233255547-4bc74bf1-46ed-43dc-be11-6954485b0fa2.png)
-برگزیدن نسخهٔ ویندوز
+*برگزیدن نسخهٔ ویندوز*
 
 ۲. نرم‌افزار را از حالت فشرده خارج کنید.
 
@@ -13,8 +13,8 @@ https://github.com/Matsuridayo/nekoray/releases
 ۴. پوشهٔ برنامه را باز کرده و فایل nekoray.exe را اجرا کنید.
 
 ۵. در سمت چپ و بالای صفحه روی Program زده و Add profile from clipboard را بزنید. درایه‌ای در جدول میان پنجرهٔ Nekoray ساخته می‌شود. روی آن کلیک کرده و دکمهٔ اِنتر را بزنید.
-چگونگی افزودن کلید شخصیتان
 ![image](https://user-images.githubusercontent.com/76447346/233255613-863caeda-c323-406d-a44f-8d862781fcd4.png)
+*چگونگی افزودن کلید شخصیتان*
 
 ۶. چنانچه ارتباط برقرار شده باشد، علامت تیک به جای شمارهٔ درایه در سمت چپ آن گذاشته می‌شود.
 
