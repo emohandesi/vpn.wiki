@@ -14,6 +14,7 @@ https://github.com/Matsuridayo/nekoray/releases
 
 ۵. در سمت چپ و بالای صفحه روی Program زده و Add profile from clipboard را بزنید. درایه‌ای در جدول میان پنجرهٔ Nekoray ساخته می‌شود. روی آن کلیک کرده و دکمهٔ اِنتر را بزنید.
 چگونگی افزودن کلید شخصیتان
+![image](https://user-images.githubusercontent.com/76447346/233255613-863caeda-c323-406d-a44f-8d862781fcd4.png)
 
 ۶. چنانچه ارتباط برقرار شده باشد، علامت تیک به جای شمارهٔ درایه در سمت چپ آن گذاشته می‌شود.
 
