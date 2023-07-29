@@ -5,20 +5,20 @@
 
 ۳. برنامهٔ v2rayNG را باز کرده و از بالای صفحه دکمهٔ افزودن (+) را زده، سپس گزینهٔ Import config from Clipboard را بزنید.
 
-![image](https://github.com/emohandesi/vpn/assets/76447346/12e5e6af-2649-4ae0-9372-38f2714cf35c)
-![image](https://github.com/emohandesi/vpn/assets/76447346/9f1fb99c-ca1e-4a7f-a27f-0889e2536e9d)
+![image](https://github.com/emohandesi/vpn/assets/76447346/7a4ebe15-3a7c-4593-98de-806b1b2ae6e6)
+![image](https://github.com/emohandesi/vpn/assets/76447346/dd4b3f34-3e68-46d2-a77a-46019fe9ae30)
 
 ۴. کلید به لیست افزوده شده است. اکنون دکمهٔ V در پایین صفحه را بزنید.
 
-![image](https://github.com/emohandesi/vpn/assets/76447346/13f44e75-35e6-4227-8a0a-7a61e3f850b7)
+![image](https://github.com/emohandesi/vpn/assets/76447346/8edd1a42-5b0f-402e-8dfe-8a8b9e5f6e06)
 
 ۵. چنانچه ارتباط موفقیت آمیز باشد، باید عبارت Connected, tap to check connection را در پایین صفحه ببینید. می‌توانید آن را بزنید تا ارتباط را تست کند.
 
-![image](https://github.com/emohandesi/vpn/assets/76447346/8f076e17-9f8b-4ae5-b54b-6d2ed3718e7b)
-![image](https://github.com/emohandesi/vpn/assets/76447346/01c5f600-b2f5-4aa0-a91b-02341a3bab17)
+![image](https://github.com/emohandesi/vpn/assets/76447346/6226bcf2-9861-4530-beb6-2dbdb9f77889)
+![image](https://github.com/emohandesi/vpn/assets/76447346/807ca784-6a01-48e9-823c-263b2df30fb2)
 
 ۶. برای اطمینان از کارکرد وی‌پی‌ان، به مرورگر گوشی بروید و وبسایت www.whatismyipaddress.com را باز کنید. باید در نقشه جایی بیرون از ایران را ببینید و آی‌پی شما دیگر ایرانی نباشد.
 
-![image](https://github.com/emohandesi/vpn/assets/76447346/e0e77782-3842-4706-a62a-7b991d30f237)
+![image](https://github.com/emohandesi/vpn/assets/76447346/16154ff7-6482-4b53-941d-ad189d7fd42f)
 
 </div>
