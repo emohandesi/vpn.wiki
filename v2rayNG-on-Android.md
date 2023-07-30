@@ -1,5 +1,5 @@
 <div dir="rtl">
-۱. برنامهٔ [v2rayNG](https://play.google.com/store/apps/details?id=com.v2ray.ang) را از Google Play Store دانلود کنید.
+۱. برنامهٔ <a href="https://play.google.com/store/apps/details?id=com.v2ray.ang">v2rayNG</a> را از Google Play Store دانلود کنید.
 
 ۲. کلید vless دریافت شده را کپی کرده که در کلیپ‌بورد باشد.
 
