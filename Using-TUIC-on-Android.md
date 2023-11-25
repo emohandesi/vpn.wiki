@@ -1,5 +1,5 @@
 <div dir="rtl">
- ابتدا آخرین ورژن برنامه نکوباکس را از لینک زیر دانلود کنید:
+ ابتدا آخرین ورژن برنامه Nekobox را از لینک زیر دانلود کنید:
 
 
 [(https://github.com/MatsuriDayo/NekoBoxForAndroid/releases)](https://github.com/MatsuriDayo/NekoBoxForAndroid/releases)
