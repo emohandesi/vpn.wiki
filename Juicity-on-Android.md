@@ -1,6 +1,5 @@
 <div dir="rtl">
-۱. نرم‌افزار NekoBox را از <a href="https://play.google.com/store/apps/details?id=moe.nb4a">Google Play Store</a> یا <a href="https://github.com/MatsuriDayo/NekoBoxForAndroid/releases">GitHub</a> دانلود و نصب کنید.
-
+۱. نرم‌افزار NekoBox را از <a href="https://play.google.com/store/apps/details?id=moe.nb4a">Google Play Store</a> یا <a href="https://github.com/MatsuriDayo/NekoBoxForAndroid/releases">GitHub</a> دانلود و نصب کنید.<br />
 
 ۲. افزونه Juicity را از <a href="https://github.com/MatsuriDayo/plugins/releases/tag/juicity-test-3">GitHub</a> دانلود و نصب کنید.
 
