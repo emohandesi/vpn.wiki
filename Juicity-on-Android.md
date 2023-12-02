@@ -21,12 +21,12 @@
 
 ۸. حالا روی علامت دکمه جلوی کلید بزنید.
 
-![4](https://github.com/emohandesi/vpn/assets/140544859/3283ddb4-b591-4e70-815a-cf7cdbeb9f6e)
+![4](https://github.com/emohandesi/vpn/assets/140544859/25ac464b-89f3-4e19-9114-3fd411657f37)
 
 ۹. کلید allowInsecure را روشن کنید. علامت تیک را بزنید تا تنظیمات ذخیره شوند.
 
 ۱۰. کلید را انتخاب کنید و دکمه دایره‌ای پایین صفحه را بزنید تا اتصال برقرار شود.
 
-![5](https://github.com/emohandesi/vpn/assets/140544859/d4325954-969c-4d3e-8ccb-cb1a56da26e5)
+![5](https://github.com/emohandesi/vpn/assets/140544859/46f34b28-20ee-42d1-a44f-bac4b844dc44)
 
 <div>
