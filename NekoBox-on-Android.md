@@ -33,13 +33,17 @@ https://github.com/MatsuriDayo/NekoBoxForAndroid/releases
 ![Screenshot_20231209-165832_NekoBox](https://github.com/emohandesi/vpn/assets/151082797/3f9ea609-b2e3-458c-8b8b-8e4251e17484)
 
 
-4. در این مرحله لینک کانفیگ TUIC را که قبلا دریافت و کپی کرده بودید به لیست کانفیگهای برنامه اضافه خواهد شد.بر روی این کانفیگ کلیلک کنید تا گوشه سمت چپ نوار صورتی رنگ ظاهر گردد.
+4. در این مرحله لینک کانفیگ TUIC را که قبلا دریافت و کپی کرده بودید به لیست کانفیگهای برنامه اضافه خواهد شد. بر روی این کانفیگ کلیلک کنید تا گوشه سمت چپ نوار صورتی رنگ ظاهر گردد.
 
 5. سپس بر روی دکمه پایین صفحه کلیک کرده تا کانفیک اجرا شود.
 
 
 ![Screenshot_20231209-170031_NekoBox](https://github.com/emohandesi/vpn/assets/151082797/c55bfcae-9401-485d-8ed2-39f6a9c0ef6d)
 ![Screenshot_20231209-170031_NekoBox - Copy](https://github.com/emohandesi/vpn/assets/151082797/0b76924d-07de-4bf5-bfd7-f7229d9c4881)
+
+6. برای اطمینان از کارکرد وی‌پی‌ان، به مرورگر گوشی بروید و وبسایت [www.whatismyipaddress.com](http://www.whatismyipaddress.com/) را باز کنید. باید در نقشه جایی بیرون از ایران را ببینید و آی‌پی شما دیگر ایرانی نباشد.
+
+
 
 
 
