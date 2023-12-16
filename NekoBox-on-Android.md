@@ -6,7 +6,7 @@
 https://github.com/MatsuriDayo/NekoBoxForAndroid/releases
 
 با باز کردن لینک، صفحه ای مانند شکل زیر مشاهده خواهید کرد:
-![Screenshot_20231216-192001_NekoBox](https://github.com/emohandesi/vpn/assets/151082797/f3bb4f3b-6e69-449a-b16e-e2991e829612)
+![nekobox1](https://github.com/emohandesi/vpn/assets/151082797/b4c26c4c-7bd1-484a-9ef9-772335086128)
 
 
 اکنون می توانید آخرین فایل منتشر شده سازگار با دستگاه خود را انتخاب و دانلود کنید:
@@ -40,7 +40,7 @@ https://github.com/MatsuriDayo/NekoBoxForAndroid/releases
 
 ![Screenshot_20231209-170031_NekoBox](https://github.com/emohandesi/vpn/assets/151082797/c55bfcae-9401-485d-8ed2-39f6a9c0ef6d)
 ![Screenshot_20231209-170031_NekoBox - Copy](https://github.com/emohandesi/vpn/assets/151082797/0b76924d-07de-4bf5-bfd7-f7229d9c4881)
-![Screenshot_20231216-192001_NekoBox](https://github.com/emohandesi/vpn/assets/151082797/e974c9ec-6919-41c6-92b9-0be981b2d39b)
+
 
 
 6. برای اطمینان از کارکرد وی‌پی‌ان، به مرورگر گوشی بروید و وبسایت [www.whatismyipaddress.com](http://www.whatismyipaddress.com/) را باز کنید. باید در نقشه جایی بیرون از ایران را ببینید و آی‌پی شما دیگر ایرانی نباشد.
