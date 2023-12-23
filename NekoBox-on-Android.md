@@ -6,11 +6,14 @@
 https://github.com/MatsuriDayo/NekoBoxForAndroid/releases
 
 با باز کردن لینک، صفحه ای مانند شکل زیر مشاهده خواهید کرد:
-![nekobox1](https://github.com/emohandesi/vpn/assets/151082797/b4c26c4c-7bd1-484a-9ef9-772335086128)
 
 
-اکنون می توانید آخرین فایل منتشر شده سازگار با دستگاه خود را انتخاب و دانلود کنید:
-![nekobox2](https://github.com/emohandesi/vpn/assets/151082797/6246dcc5-7137-48fa-90e1-ac6d8d90ccb2)
+سپس می توانید آخرین فایل منتشر شده سازگار با دستگاه خود را انتخاب و دانلود کنید:
+
+![Screenshot_20231223-095435_Chrome](https://github.com/emohandesi/vpn/assets/151082797/4b91f880-2e15-4963-aa23-2b18163db103)
+![Screenshot_20231223-095515_Chrome](https://github.com/emohandesi/vpn/assets/151082797/153ac211-4842-421e-9cfd-d40acac8ccde)
+
+
 
 
 
