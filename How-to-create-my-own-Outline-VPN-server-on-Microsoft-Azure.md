@@ -25,13 +25,14 @@ Please be patient as there are many steps involved and if you are doing it for t
 ![image](https://github.com/emohandesi/vpn/assets/76447346/e16ab66c-a6d5-40f0-b4f3-15de34d9aa9d)
 
 8. Select see all sizes.
+
 ![image](https://github.com/emohandesi/vpn/assets/76447346/f84520fc-e4a0-40cc-a40d-ea5e20db3ea7)
 
 9. Sort them by Cost/Month.
 ![image](https://github.com/emohandesi/vpn/assets/76447346/39e3c5c3-e4e2-4d8a-9f9e-d505b38d3b00)
 
-10. Select `B1ls`. You do not need a fancy machine to run a VPN server. A VPN server uses virtually no CPU or RAM resources. CPU and RAM usage are usually minimal in a VPN machine.
-![image](https://github.com/emohandesi/vpn/assets/76447346/a852b64b-26cd-4403-9d2b-3d151f81fb1d)
+10. Select `B1s`. You do not need a fancy machine to run a VPN server. A VPN server uses virtually no CPU or RAM resources. CPU and RAM usage are usually minimal in a VPN machine. I recommend at least 1 GB of RAM in Azure. Pretty much every where else you can set up a server in a 0.5 GB RAM server, but not in Azure! :(
+![image](https://github.com/emohandesi/vpn/assets/76447346/35b9f6b5-df99-45e5-83e7-c3065922ff45)
 
 11. Select Password for authentication type and type a username/password. Alternatively, you can select `SSH public key` if you have a public key or you want to create one. It is way more convenient, by the way.
 ![image](https://github.com/emohandesi/vpn/assets/76447346/a56e2118-a0e4-42f0-8758-3df132e8b57e)
