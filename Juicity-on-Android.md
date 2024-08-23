@@ -11,28 +11,41 @@
 
 ۳. وارد نرم‌افزار NekoBox شوید و روی سه خط بالای صفحه (منوی همبرگری) بزنید.
 
-![2](https://github.com/emohandesi/vpn/assets/140544859/b4c50e20-5917-4798-8aa3-96d543e1e25a)
+![44](https://github.com/user-attachments/assets/bbdabe08-8e3c-44cc-82ab-cf555183726d)
 
 ۴. Settings را انتخاب کنید و وارد Advanced plugin شوید.
 
-![3](https://github.com/emohandesi/vpn/assets/140544859/04b392b3-ad07-498b-abb3-1625fc8644b2)
+![55](https://github.com/user-attachments/assets/091dd407-6ad8-4930-aed0-190a6b25e22e)
+<br /><br />
+![66](https://github.com/user-attachments/assets/a5dad176-5f46-4d45-95f5-68e553b13640)
 
 ۵. کلید Juicity for NekoBox را روشن کنید.
 
+![77](https://github.com/user-attachments/assets/812d8974-6783-48c9-a005-dff319f3e07e)
+
+
 ۶.  به صفحه اصلی برگردید و از بالای صفحه روی دکمهٔ افزودن (+) بزنید.
 
-![4](https://github.com/emohandesi/vpn/assets/140544859/b8f07999-1a05-4317-b813-2fa003ed77f0)
+![88](https://github.com/user-attachments/assets/791580e1-b9b5-45dd-9a87-5b842bf4fba6)
+
+
 
 ۷. Import from Clipboard را انتخاب کنید تا کلید شما به برنامه افزوده شود.
 
-۸. حالا روی علامت دکمهٔ جلوی کلید بزنید.
+![99](https://github.com/user-attachments/assets/f036502e-6f88-464f-9565-2a83c843eb15)
 
-![5](https://github.com/emohandesi/vpn/assets/140544859/16aa8e6b-4b38-4a60-a6d1-b23dcdc12d9f)
+
+۸. حالا روی علامت ٍ Edit دکمهٔ جلوی کلید بزنید.
+
+![11](https://github.com/user-attachments/assets/92007a17-d3f7-4b08-b60b-6f0de92ddd1a)
 
 ۹. کلید allowInsecure را روشن کنید. علامت تیک را بزنید تا تنظیمات ذخیره شوند.
 
+![12](https://github.com/user-attachments/assets/63d0c1a6-91f2-47d6-b9f7-d997db7ccc18)
+
+
 ۱۰. کلید را انتخاب کنید و دکمهٔ گرد پایین صفحه را بزنید تا اتصال برقرار شود.
 
-![6](https://github.com/emohandesi/vpn/assets/140544859/6c5e6294-1455-4de3-8e72-7291f0c93f21)
+![13](https://github.com/user-attachments/assets/54eac6e0-edf0-406e-bb02-68fedccc0929)
 
 <div>
