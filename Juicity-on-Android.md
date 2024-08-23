@@ -1,11 +1,13 @@
 <div dir="rtl">
 ۱. نرم‌افزار NekoBox را از <a href="https://github.com/MatsuriDayo/NekoBoxForAndroid/releases">GitHub</a> دانلود و نصب کنید.
-(نسخه‌ای را نصب کنید که جلوی آن برچسب سبز رنگ <font color="green">Latest</font> باشد.)
 <br /><br />
 
-![1](https://github.com/emohandesi/vpn/assets/140544859/b5717876-49aa-4729-8270-aa5d6e2cd3c0)
+![1](https://github.com/user-attachments/assets/08f52517-7437-4496-8dad-8de969105952)
 
 ۲. افزونه Juicity را از <a href="https://github.com/MatsuriDayo/plugins/releases/tag/juicity-test-3">GitHub</a> دانلود و نصب کنید.
+
+![22](https://github.com/user-attachments/assets/c82cbd52-c60b-4100-90f2-b56a8fac3140)
+
 
 ۳. وارد نرم‌افزار NekoBox شوید و روی سه خط بالای صفحه (منوی همبرگری) بزنید.
 
