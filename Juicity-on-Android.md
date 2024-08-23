@@ -35,7 +35,7 @@
 ![99](https://github.com/user-attachments/assets/f036502e-6f88-464f-9565-2a83c843eb15)
 
 
-۸. حالا روی علامت ٍ Edit دکمهٔ جلوی کلید بزنید.
+۸. حالا علامت Edit بر روی کلید را انتخاب کنید
 
 ![11](https://github.com/user-attachments/assets/92007a17-d3f7-4b08-b60b-6f0de92ddd1a)
 
@@ -44,7 +44,7 @@
 ![12](https://github.com/user-attachments/assets/63d0c1a6-91f2-47d6-b9f7-d997db7ccc18)
 
 
-۱۰. کلید را انتخاب کنید و دکمهٔ گرد پایین صفحه را بزنید تا اتصال برقرار شود.
+۱۰.  به صفحه ی اصلی برگردید، کلید را انتخاب کنید و دکمهٔ گرد پایین صفحه را بزنید تا اتصال برقرار شود .
 
 ![13](https://github.com/user-attachments/assets/54eac6e0-edf0-406e-bb02-68fedccc0929)
 
