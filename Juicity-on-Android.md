@@ -1,6 +1,6 @@
 <div dir="rtl">
 ۱. نرم‌افزار NekoBox را از <a href="https://github.com/MatsuriDayo/NekoBoxForAndroid/releases">GitHub</a> دانلود و نصب کنید.
-همچنین می توانید در محیط اندروید از <a href="https://play.google.com/store/apps/details?id=moe.nb4a&hl=en">PlayStore</a> این نرم‌افزار را دانلود کنید.
+همچنین می توانید در محیط اندروید از <a href="https://play.google.com/store/apps/details?id=moe.nb4a&hl=en">Google PlayStore</a> این نرم‌افزار را دانلود کنید.
 
 ![1](https://github.com/user-attachments/assets/08f52517-7437-4496-8dad-8de969105952)
 
