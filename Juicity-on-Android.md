@@ -1,9 +1,9 @@
 <div dir="rtl">
-1. نرم‌افزار NekoBox را از <a href="https://github.com/MatsuriDayo/NekoBoxForAndroid/releases">GitHub</a>دانلود و نصب کنید. همچنین می‌توانید این نرم‌افزار را از <a href="https://play.google.com/store/apps/details?id=moe.nb4a&hl=en">Google Play Store</a> در محیط اندروید دانلود کنید.
+1. نرم‌افزار NekoBox را از <a href="https://github.com/MatsuriDayo/NekoBoxForAndroid/releases">GitHub</a> دانلود و نصب کنید. همچنین می‌توانید این نرم‌افزار را از <a href="https://play.google.com/store/apps/details?id=moe.nb4a&hl=en">Google Play Store</a> در محیط اندروید دانلود کنید.
 
  ![1](https://github.com/user-attachments/assets/08f52517-7437-4496-8dad-8de969105952)
 
-2. اگر نرم‌افزار را از سایت گیت هاب دانلود کرده اید، برای فعال نمودن افزونه Juicity  مراحل زیر را دنبال کنید:
+2. اگر نرم‌افزار را از سایت گیت هاب دانلود کرده‌اید، برای فعال نمودن افزونه Juicity  مراحل زیر را دنبال کنید:
 
 *  افزونه Juicity را از <a href="https://github.com/MatsuriDayo/plugins/releases/tag/juicity-test-3">GitHub</a> دانلود و نصب کنید.
 
@@ -23,13 +23,13 @@
  ![77](https://github.com/user-attachments/assets/812d8974-6783-48c9-a005-dff319f3e07e)
 
 
- 3. اگر نرم‌افزار را از گوگل استور دانلود کرده اید، برای فعال نمودن افزونه  Juicity، مراحل زیر را دنبال کنید:
+ 3. اگر نرم‌افزار را از گوگل پلی استور دانلود کرده‌اید، برای فعال نمودن افزونه  Juicity، مراحل زیر را دنبال کنید:
 
- * وارد نرم‌افزار شده و گزینه setting  را انتخاب نمایید.
+ * وارد نرم‌افزار شده و گزینه Setting  را انتخاب نمایید.
 
  ![photo_2024-09-29_13-00-16](https://github.com/user-attachments/assets/0a9a5359-32a6-40a0-bd8f-b80abaa0a7c0)
 
- * پس از باز شدن صفحه setting، وارد قسمت Advanced plugin شوید:
+ * پس از باز شدن صفحه Setting، وارد قسمت Advanced plugin شوید:
 
  ![photo_2024-09-29_13-00-12](https://github.com/user-attachments/assets/922adc3e-28a1-429e-a97b-0b3626210ebd)
 
