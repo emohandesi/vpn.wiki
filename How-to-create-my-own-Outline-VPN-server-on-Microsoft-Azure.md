@@ -166,4 +166,4 @@ azureuser@machine5:~$
 33. Copy the access key and share it with your friends and relatives in Iran. They need to have the Outline Client app installed on their devices and import the key you give them to use your VPN server.
 ![image](https://github.com/emohandesi/vpn/assets/76447346/b7da3079-c3ba-4d79-b237-fde52cba864d)
 
-[How to create my own VPN for using in Iran](How‐to‐create‐my‐own‐Outline‐VPN‐server‐on‐Microsoft‐Azure/Outline Version)
+[OutlineVersion](How-to-create-my-own-Outline-VPN-server-on-Microsoft-Azure/OutlineVersion)
