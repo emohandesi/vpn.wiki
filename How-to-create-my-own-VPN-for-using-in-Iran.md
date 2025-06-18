@@ -33,5 +33,3 @@ https://github.com/aleskxyz/reality-ezpz#quick-start
 7. Use the following instructions to connect to your VPN server and test it.
 
 https://github.com/emohandesi/vpn/wiki/v2rayNG-on-Android
-
-[How to create my own VPN for using in Iran](How‐to‐create‐my‐own‐Outline‐VPN‐server‐on‐Microsoft‐Azure/Outline Version)
