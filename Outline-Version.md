@@ -4,7 +4,7 @@
 
 1. روی دکمهٔ همبرگر بزنید:
 
-![image](https://github.com/user-attachments/assets/7c217b25-a3eb-4bc7-95cb-67c354a5cc45)
+![image](https://github.com/user-attachments/assets/37c03346-9525-4de8-b21e-5aec5fcfe1ee)
 
 2. روی About بزنید:
 
