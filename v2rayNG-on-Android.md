@@ -1,5 +1,9 @@
 <div dir="rtl">
-۱. برنامهٔ <a href="https://play.google.com/store/apps/details?id=com.v2ray.ang">v2rayNG</a> را از Google Play Store دانلود کنید.
+۱. برنامهٔ <a href="https://github.com/2dust/v2rayng/releases">v2rayNG</a>  را از Google Play Store دانلود کنید.
+
+همچنین در صورت در دسترس نبودن این اپلیکیشن در Google Play Store, با کلیک این <a href="https://github.com/2dust/v2rayng/releases">آدرس</a> و مراجعه به بخش Assets  نسخه سازگار با دستگاه خود را نصب کنید.
+
+<img width="550" height="400" alt="Untitled" src="https://github.com/user-attachments/assets/40f26a0b-f439-4f6a-b3b5-fa951b23b1c9" />
 
 ۲. کلید vless دریافت شده را کپی کرده که در کلیپ‌بورد باشد.
 
