@@ -3,8 +3,6 @@
 
 همچنین در صورت در دسترس نبودن این اپلیکیشن در Google Play Store,  با کلیک این <a href="https://github.com/2dust/v2rayng/releases">آدرس</a> و مراجعه به بخش Assets  نسخه سازگار با دستگاه خود را نصب کنید.
 
-<img width="400" height="500" alt="Untitled" src="https://github.com/user-attachments/assets/0db73a22-dd83-4962-b50a-42e88b85bbff" />
-
 ۲. کلید vless دریافت شده را کپی کرده که در کلیپ‌بورد باشد.
 
 ۳. برنامهٔ v2rayNG را باز کرده و از بالای صفحه دکمهٔ افزودن (+) را زده، سپس گزینهٔ Import config from Clipboard را بزنید.
