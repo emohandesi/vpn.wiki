@@ -1,5 +1,5 @@
 1. Purchase a VPS from Iranian VPS providers such as Haio, Iran Server, etc.
-2. Run the following command on CMD to create an SSH tunnel:
+2. Run the following command on CMD to create an SSH tunnel. Note that it does not give you a prompt once you log in.
 ```bash
 ssh -fN -D 0.0.0.0:9096 root@IRANIAN_SERVER_IP
 ```
